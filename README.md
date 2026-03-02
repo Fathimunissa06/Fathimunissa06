@@ -1,16 +1,4 @@
-## Hi there 👋
-
-<!--
-**Fathimunissa06/Fathimunissa06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...# 💫 About Me:
+# 💫 About Me:
 I’m currently working on Second Service – A startup focused on reducing food waste by connecting restaurants with NGOs<br>I’m looking to collaborate on Social impact tech projects, Real-world AI/ML problem-solving projects, GSoC-friendly organizations, <br>I’m currently learning Advanced Java, AI for real-world problem solving, react<br>Ask me about java, python, mongo db, mysql, datastructures, frontend<br>Fun fact<br><br>I love combining technology with real-world social impact
 
 
@@ -31,6 +19,3 @@ I’m currently working on Second Service – A startup focused on reducing food
 [![](https://visitcount.itsvg.in/api?id=Fathimunissa06&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
